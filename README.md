@@ -64,3 +64,22 @@ Sheetal Shivraj
 GitHub: https://github.com/sheetalshivraj
 
 ⭐ This project demonstrates practical Python programming and problem-solving skills.
+
+
+
+## Project Screenshots
+
+### Main Menu
+![Main Menu](screenshots/Screenshot 2026-12-23 125910.png)
+
+### Search Employees
+![Search Employees](screenshots/Screenshot 2026-12-23 130125.png)
+
+### View Employees
+![View Employees](screenshots/Screenshot 2026-12-23 125910.png)
+
+### Delete Employee
+![Delete Employee](screenshots/Screenshot 2026-12-23 130234.png)
+
+### Exit
+![Exit](screenshots/Screenshot 2026-12-23 130216.png)
